@@ -1,14 +1,17 @@
-name: heat_app
-description: "A new Flutter project."
-publish_to: 'none'
-version: 0.1.0
+name: heat_safety_companion
+description: Dubai Heat Safety Companion MVP
+publish_to: "none"
+version: 0.1.0+1
 
 environment:
-  sdk: ^3.8.1
+  sdk: ">=3.3.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  geolocator: ^14.0.2
 
 dev_dependencies:
   flutter_test:

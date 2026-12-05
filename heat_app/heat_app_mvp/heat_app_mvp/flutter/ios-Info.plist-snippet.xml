@@ -1,0 +1,3 @@
+<!-- Merge this key into ios/Runner/Info.plist inside the top-level <dict>. -->
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Your location is used to retrieve local environmental conditions while the app is open.</string>
